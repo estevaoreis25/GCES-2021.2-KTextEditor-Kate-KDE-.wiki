@@ -5,7 +5,7 @@
 |--|:--:|
 |Aline Helena Lermen | 18/0011961 |
 | Davi Marinho da Silva Campos | 19/0026600 |
-| Estevão | |
+| Estevão de Jesus Reis| 18/0052616 |
 | Felipe | |
 | Gabriel | |
 | Giovana | |
