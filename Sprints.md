@@ -11,7 +11,7 @@
 | Integrantes | Link da Issue | Explicação da sprint | Status do MR na sprint | Link MR |
 |--|:--:|--|:--:|:--:|
 | Aline Lermen,  Davi Marinho,  Gabriel Hussein | [issue](https://invent.kde.org/utilities/kate/-/issues/49)| continuação e fechamento da issue iniciada na sprint anterior | Merjado | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/588) |
-| Felipe Borges,  Giovana Dionísio | [issue](https://invent.kde.org/utilities/kate/-/issues/48)| | Não aberto | [MR]() |
+| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| Foi escolhido a issue Improve CMake Plugin para essa sprint. Durante quase todo o momento da sprint, foi gasto buscando entender com propriedade o que deveria ser feito. Além disso, foi preciso um pouco sobre o QT para que se pudesse iniciar a issue.| Não aberto |  |
 
 
 ## Sprint 3
@@ -19,13 +19,14 @@
 | Integrantes | Link da Issue | Explicação da sprint | Status do MR na sprint | Link MR |
 |--|:--:|--|:--:|:--:|
 | Aline Lermen,  Davi Marinho,  Gabriel Hussein | [issue](https://invent.kde.org/utilities/kate/-/issues/50)| inicio dos trabalhos na nova issue. Abrimos o MR, e começamos a fazer algumas modificações solicitadas | Aberto | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/634) |
-
+| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| Foi desenvolvido a o que seria a ideia inicial do plugin, porém a ideia foi evoluindo e mais requisitos foram impostos para que o merge fosse aceito, portanto não foi possível aceitar o MR. | Aberto | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/652) |
 
 ## Sprint 4
 
 | Integrantes | Link da Issue | Explicação da sprint | Status do MR na sprint | Link MR |
 |--|:--:|--|:--:|:--:|
 | Aline Lermen,  Davi Marinho,  Gabriel Hussein | [issue](https://invent.kde.org/utilities/kate/-/issues/50)| Terminamos de mexer nas sugestões dadas no MR. MR foi aceito e merjado | Merjado | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/634) |
+| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)|Após vários pedidos de mudança no código do plugin, solicitados pelo Tomaz, outros contribuidores do Kate sugeriram mais correções, além de novas funcionalidades no plugin| Aberto | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/652) |
 
 
 ## Sprint 5 (SOLID e Clean Code)
@@ -34,8 +35,11 @@
 |--|:--:|--|:--:|:--:|
 | Aline Lermen, Gabriel Hussein | - | foram feitas alterações de forma individual, porém depois juntamos elas em um só MR | Aberto | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/717) |
 | Davi Marinho | - | foram feitas alterações em partes do código já trabalhadas anteriormente. Apenas [commit no repositório forkado](https://invent.kde.org/davimarinho/kate/-/commit/6d9d6795b09bd5495df3b0d71e44927bca57ed09) individual, não foi aberto MR | Não aberto | - |
+| Estevão Reis| [branch](https://invent.kde.org/estevaoreis/kate/-/tree/SOLID-EstevaoReis) | Aplicação das técnicas de cleanCode no plugin rainbowparens | Não aberto |  |
+
 
 ## Sprint 6 (Sprint extra e dívidas técnicas)
 
 | Integrantes | Link da Issue | Explicação da sprint | Status do MR na sprint | Link MR |
 |--|:--:|--|:--:|:--:|
+| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| Todas as sugestões de alterações e evolução do plugin Cmake Tools foram aplicadas, porém após isso, foi feito um rebase da master que possuia código que não estava passando no pipeline do Kate e portanto ainda não foi aceito o MR, mesmo com tudo já implementado | Aberto | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/652) |
