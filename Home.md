@@ -7,7 +7,7 @@
 | Davi Marinho da Silva Campos | 19/0026600 |
 | Estevão de Jesus Reis| 18/0052616 |
 | Felipe | |
-| Gabriel | |
+| Gabriel Alves Hussein |17/0103200 |
 | Giovana | |
 | Marcos | |
 
