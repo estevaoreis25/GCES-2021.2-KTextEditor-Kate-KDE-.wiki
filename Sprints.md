@@ -4,6 +4,7 @@
 | Integrantes | Link da Issue | Explicação da sprint | Status do MR na sprint | Link MR |
 |--|:--:|--|:--:|:--:|
 | Aline Lermen,  Davi Marinho,  Gabriel Hussein | [issue](https://invent.kde.org/utilities/kate/-/issues/49)| início da sprint: ainda em fase de entender projeto junto ao Tomaz, além de terminar de configurar o ambiente. Na segunda parte da sprint: foco na issue | Não aberto | - |
+| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| início da sprint: ainda em fase de entender projeto junto ao Tomaz, além de terminar de configurar o ambiente. | Não aberto | - |
   
 
 ## Sprint 2
@@ -11,7 +12,7 @@
 | Integrantes | Link da Issue | Explicação da sprint | Status do MR na sprint | Link MR |
 |--|:--:|--|:--:|:--:|
 | Aline Lermen,  Davi Marinho,  Gabriel Hussein | [issue](https://invent.kde.org/utilities/kate/-/issues/49)| continuação e fechamento da issue iniciada na sprint anterior | Merjado | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/588) |
-| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| Foi escolhido a issue Improve CMake Plugin para essa sprint. Durante quase todo o momento da sprint, foi gasto buscando entender com propriedade o que deveria ser feito. Além disso, foi preciso um pouco sobre o QT para que se pudesse iniciar a issue.| Não aberto |  |
+| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| Foi escolhido a issue Improve CMake Plugin para essa sprint. Durante quase todo o momento da sprint, foi gasto buscando entender com propriedade o que deveria ser feito. Além disso, foi preciso um pouco sobre o QT para que se pudesse iniciar a issue. Alem disso, o Tomaz passou um treinamento de QT.| Não aberto | - |
 
 
 ## Sprint 3
@@ -36,6 +37,7 @@
 | Aline Lermen, Gabriel Hussein | - | foram feitas alterações de forma individual, porém depois juntamos elas em um só MR | Aberto | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/717) |
 | Davi Marinho | - | foram feitas alterações em partes do código já trabalhadas anteriormente. Apenas [commit no repositório forkado](https://invent.kde.org/davimarinho/kate/-/commit/6d9d6795b09bd5495df3b0d71e44927bca57ed09) individual, não foi aberto MR | Não aberto | - |
 | Estevão Reis| [branch](https://invent.kde.org/estevaoreis/kate/-/tree/SOLID-EstevaoReis) | Aplicação das técnicas de cleanCode no plugin rainbowparens | Não aberto |  |
+| Marcos Tavares| [branch](https://invent.kde.org/marcosgtavares/kate/-/tree/issue46) | Aplicação das técnicas de cleanCode no widget que estava sendo desenvolvido ao longo da materia. | Aberto |  |
 
 
 ## Sprint 6 (Sprint extra e dívidas técnicas)

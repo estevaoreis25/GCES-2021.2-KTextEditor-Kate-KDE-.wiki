@@ -9,7 +9,7 @@
 | Felipe | |
 | Gabriel Alves Hussein |17/0103200 |
 | Giovana | |
-| Marcos | |
+| Marcos Gabriel Tavares | 17/0041042 |
 
 
 ### Resumo das sprints [aqui](https://github.com/estevaoreis25/GCES-2021.2-KTextEditor-Kate-KDE-/wiki/Sprints)
