@@ -42,6 +42,7 @@
 | Estevão Reis| [branch](https://invent.kde.org/estevaoreis/kate/-/tree/SOLID-EstevaoReis) | Aplicação das técnicas de cleanCode no plugin rainbowparens | Não aberto |  |
 | Marcos Tavares| [branch](https://invent.kde.org/marcosgtavares/kate/-/tree/issue46) | Aplicação das técnicas de cleanCode no widget que estava sendo desenvolvido ao longo da materia. | Aberto |  |
 | Giovana Vitor | [branch](https://invent.kde.org/giovanadionisio/kate/-/tree/sprint5) | Aplicação das técnicas de cleanCode e SOLID no plugin rainbowparens | Não aberto | - |
+| Felipe Borges | [branch](https://invent.kde.org/bumbleblo/kate/-/merge_requests/1) | Aplicação da técnica de SOLID e CleanCode| Não aberto | - |
 
 
 ## Sprint 6 (Sprint extra e dívidas técnicas)
