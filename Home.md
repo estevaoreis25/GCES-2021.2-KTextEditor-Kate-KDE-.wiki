@@ -8,7 +8,7 @@
 | Estevão de Jesus Reis| 18/0052616 |
 | Felipe | |
 | Gabriel Alves Hussein |17/0103200 |
-| Giovana | |
+| Giovana Vitor Dionisio Santana| 18/0017659 |
 | Marcos Gabriel Tavares | 17/0041042 |
 
 
