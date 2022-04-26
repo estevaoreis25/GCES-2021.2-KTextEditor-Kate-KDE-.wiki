@@ -14,7 +14,7 @@ Welcome to the GCES-2021.2-KTextEditor-Kate-KDE- wiki!
 |--|:--:|:--:|--|--|
 | Aline Lermen,  Davi Marinho,  Gabriel Hussein | [issue](https://invent.kde.org/utilities/kate/-/issues/49)| | Não aberto | [MR]() |
 | Felipe Borges,  Giovana Dionísio | [issue](https://invent.kde.org/utilities/kate/-/issues/48)| | Não aberto | [MR]() |
-| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| Foi escolhido a issue Improve CMake Plugin para essa sprint. Durante quase todo o momento da sprint, foi gasto buscando entender com propriedade o que deveria ser feito. Além disso foi preciso um pouco sobre o QT para que se pudesse iniciar a issue.| Não aberto |  |
+| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| Foi escolhido a issue Improve CMake Plugin para essa sprint. Durante quase todo o momento da sprint, foi gasto buscando entender com propriedade o que deveria ser feito. Além disso, foi preciso um pouco sobre o QT para que se pudesse iniciar a issue.| Não aberto |  |
 
 
 ## Sprint 3
@@ -23,7 +23,7 @@ Welcome to the GCES-2021.2-KTextEditor-Kate-KDE- wiki!
 |--|:--:|--|--|--|
 | Aline Lermen,  Davi Marinho,  Gabriel Hussein | [issue](https://invent.kde.org/utilities/kate/-/merge_requests/717)| | Aberto | [MR]() |
 | Felipe Borges,  Giovana Dionísio | [issue](https://invent.kde.org/utilities/kate/-/issues/48)| | Não aberto | [MR]() |
-| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| Foi desenvolvido a o que seria a ideia inicial do plugin, porém a idéia foi evoluindo e mais requisitos foram impostos para que o merge fosse aceito, portanto não foi possível aceitar o MR. | Aberto | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/652) |
+| Estevão Reis, Marcos Tavares | [issue](https://invent.kde.org/utilities/kate/-/issues/46)| Foi desenvolvido a o que seria a ideia inicial do plugin, porém a ideia foi evoluindo e mais requisitos foram impostos para que o merge fosse aceito, portanto não foi possível aceitar o MR. | Aberto | [MR](https://invent.kde.org/utilities/kate/-/merge_requests/652) |
 
 ## Sprint 4
 
